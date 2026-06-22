@@ -1,5 +1,9 @@
 # The Orderliness Hypothesis: The Correlation Of Rail And Housing Development In London
 
+## Contribution
+
+This paper tests whether London's privately developed rail network expanded in an orderly sequence toward the densest unserved areas. Historical station and population data show how network deployment correlated with urban density while also recognizing the reinforcing process through which rail access subsequently reshaped housing development.
+
 This folder is a cleaned public-upload package for `paper-2008-04`.
 
 ## Citation
